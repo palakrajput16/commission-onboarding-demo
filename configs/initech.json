@@ -1,0 +1,25 @@
+{
+  "customer": "initech",
+  "source": {
+    "type": "api",
+    "path": "initech.json"
+  },
+  "columns": {
+    "deal_id": "id",
+    "rep_id": "rep",
+    "close_date": "date",
+    "amount": "amt",
+    "status": "state"
+  },
+  "date_format": "MM-dd-yyyy",
+  "include_status": "Closed Won",
+  "plan": {
+    "base_rate": 0.04,
+    "accelerator_rate": 0.07,
+    "quarterly_quota": {
+      "I1": 550000,
+      "I2": 550000,
+      "I3": 550000
+    }
+  }
+}

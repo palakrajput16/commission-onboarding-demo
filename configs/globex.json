@@ -1,0 +1,25 @@
+{
+  "customer": "globex",
+  "source": {
+    "type": "excel",
+    "path": "globex.xlsx"
+  },
+  "columns": {
+    "deal_id": "Deal Ref",
+    "rep_id": "Seller Code",
+    "close_date": "Signed Date",
+    "amount": "Net Amount",
+    "status": "Status"
+  },
+  "date_format": "dd/MM/yyyy",
+  "include_status": "Closed Won",
+  "plan": {
+    "base_rate": 0.06,
+    "accelerator_rate": 0.09,
+    "quarterly_quota": {
+      "G1": 600000,
+      "G2": 600000,
+      "G3": 600000
+    }
+  }
+}

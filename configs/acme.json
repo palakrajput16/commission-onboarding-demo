@@ -1,0 +1,25 @@
+{
+  "customer": "acme",
+  "source": {
+    "type": "csv",
+    "path": "acme.csv"
+  },
+  "columns": {
+    "deal_id": "opp_id",
+    "rep_id": "owner",
+    "close_date": "closed_on",
+    "amount": "value",
+    "status": "stage"
+  },
+  "date_format": "yyyy-MM-dd",
+  "include_status": "Closed Won",
+  "plan": {
+    "base_rate": 0.05,
+    "accelerator_rate": 0.08,
+    "quarterly_quota": {
+      "A1": 500000,
+      "A2": 500000,
+      "A3": 500000
+    }
+  }
+}
